@@ -1,0 +1,4 @@
+-r requirements.txt
+accelerate==1.16.0
+bitsandbytes==0.51.0
+peft==0.22.0

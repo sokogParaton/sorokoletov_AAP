@@ -1,0 +1,36 @@
+% !TeX program = xelatex
+% Курсовая работа. Сборка: latexmk (настройки в .latexmkrc) или XeLaTeX три раза подряд.
+\documentclass[14pt, a4paper, oneside]{extreport}
+\input{preamble}
+\input{data}
+\hypersetup{pdftitle={\topic}, pdfauthor={\student}, pdflang=ru}
+
+\begin{document}
+
+\input{front/title}
+\pagenumbering{roman}             % вшитые листы, номер не печатается
+\input{front/task}
+\input{front/review}
+
+\input{chapters/01_annotation}
+\clearpage
+\pagenumbering{arabic}\setcounter{page}{2}\showpagenumbertrue
+\tableofcontents
+\input{chapters/02_abbreviations}
+\input{chapters/03_intro}
+\input{chapters/04_theory}
+\input{chapters/05a_practice_method}
+\input{chapters/05b_practice_results}
+\input{chapters/05c_results}
+\input{chapters/06_conclusion}
+\input{chapters/07_recommendations}
+\input{references}
+
+\appendix
+\input{chapters/08_appendices}
+
+% Дата окончания работы и подпись на последней странице
+\par\vspace{24bp}
+{\singlespacing\noindent «\blank{7mm}» \blank{22mm} \workyear~г.\hfill\blank{33mm} \studentshort\par}
+
+\end{document}

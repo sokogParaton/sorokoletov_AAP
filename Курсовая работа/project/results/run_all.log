@@ -1,0 +1,89 @@
+культура: C = 0.3 точность на dev {0.1: 0.8995433789954338, 0.3: 0.91324200913242, 1: 0.91324200913242, 3: 0.91324200913242}
+срок: C = 3 регионы: C = 3
+{'C': 0.3, 'dev': {0.1: 0.8995433789954338, 0.3: 0.91324200913242, 1: 0.91324200913242, 3: 0.91324200913242}, 'seconds': 0.0008125235824871216, 'test': 0.8756345177664975, 'new_crops': 0.0, 'frequent': 'Томат', 'frequent_test': 0.13705583756345177, 'fields': {'crop': 0.8756345177664975, 'ripeness': 0.8121827411167513, 'regions': 0.6928934010152284}, 'card': 0.48984771573604063}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 14381.69it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 {'free': 0.9, 'greedy': 0.9, 'best': 0.9}
+100 {'free': 0.85, 'greedy': 0.85, 'best': 0.86}
+150 {'free': 0.833, 'greedy': 0.84, 'best': 0.847}
+200 {'free': 0.835, 'greedy': 0.84, 'best': 0.845}
+219 {'free': 0.84, 'greedy': 0.845, 'best': 0.849}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 24258.74it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 {'free': 0.82, 'retry': 0.82, 'nearest': 0.82, 'greedy': 0.82, 'beam': 0.82, 'best': 0.82, 'group': 0.82}
+100 {'free': 0.81, 'retry': 0.81, 'nearest': 0.81, 'greedy': 0.81, 'beam': 0.81, 'best': 0.81, 'group': 0.82}
+150 {'free': 0.787, 'retry': 0.787, 'nearest': 0.787, 'greedy': 0.787, 'beam': 0.787, 'best': 0.787, 'group': 0.807}
+200 {'free': 0.8, 'retry': 0.8, 'nearest': 0.8, 'greedy': 0.8, 'beam': 0.8, 'best': 0.8, 'group': 0.82}
+250 {'free': 0.812, 'retry': 0.812, 'nearest': 0.812, 'greedy': 0.812, 'beam': 0.812, 'best': 0.812, 'group': 0.836}
+300 {'free': 0.807, 'retry': 0.807, 'nearest': 0.807, 'greedy': 0.807, 'beam': 0.803, 'best': 0.803, 'group': 0.827}
+350 {'free': 0.783, 'retry': 0.783, 'nearest': 0.783, 'greedy': 0.783, 'beam': 0.783, 'best': 0.783, 'group': 0.803}
+400 {'free': 0.79, 'retry': 0.79, 'nearest': 0.79, 'greedy': 0.79, 'beam': 0.79, 'best': 0.79, 'group': 0.81}
+450 {'free': 0.784, 'retry': 0.784, 'nearest': 0.784, 'greedy': 0.784, 'beam': 0.782, 'best': 0.782, 'group': 0.802}
+500 {'free': 0.782, 'retry': 0.782, 'nearest': 0.782, 'greedy': 0.782, 'beam': 0.778, 'best': 0.778, 'group': 0.798}
+550 {'free': 0.778, 'retry': 0.778, 'nearest': 0.778, 'greedy': 0.778, 'beam': 0.775, 'best': 0.775, 'group': 0.798}
+600 {'free': 0.777, 'retry': 0.777, 'nearest': 0.777, 'greedy': 0.777, 'beam': 0.775, 'best': 0.775, 'group': 0.797}
+650 {'free': 0.777, 'retry': 0.777, 'nearest': 0.777, 'greedy': 0.777, 'beam': 0.775, 'best': 0.775, 'group': 0.795}
+700 {'free': 0.769, 'retry': 0.769, 'nearest': 0.769, 'greedy': 0.769, 'beam': 0.767, 'best': 0.767, 'group': 0.79}
+750 {'free': 0.768, 'retry': 0.769, 'nearest': 0.768, 'greedy': 0.769, 'beam': 0.768, 'best': 0.768, 'group': 0.791}
+788 {'free': 0.763, 'retry': 0.764, 'nearest': 0.763, 'greedy': 0.764, 'beam': 0.763, 'best': 0.763, 'group': 0.786}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 34540.23it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 {'free': 0.04, 'retry': 0.04, 'nearest': 0.04, 'greedy': 0.04, 'beam': 0.04, 'best': 0.04, 'group': 0.04}
+100 {'free': 0.09, 'retry': 0.09, 'nearest': 0.09, 'greedy': 0.09, 'beam': 0.09, 'best': 0.09, 'group': 0.09}
+150 {'free': 0.067, 'retry': 0.067, 'nearest': 0.067, 'greedy': 0.067, 'beam': 0.067, 'best': 0.067, 'group': 0.067}
+200 {'free': 0.05, 'retry': 0.05, 'nearest': 0.05, 'greedy': 0.05, 'beam': 0.05, 'best': 0.05, 'group': 0.05}
+250 {'free': 0.044, 'retry': 0.044, 'nearest': 0.048, 'greedy': 0.048, 'beam': 0.044, 'best': 0.044, 'group': 0.044}
+291 {'free': 0.041, 'retry': 0.041, 'nearest': 0.045, 'greedy': 0.045, 'beam': 0.041, 'best': 0.041, 'group': 0.041}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 24906.99it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 карточек
+100 карточек
+150 карточек
+200 карточек
+250 карточек
+300 карточек
+350 карточек
+400 карточек
+450 карточек
+500 карточек
+550 карточек
+600 карточек
+650 карточек
+700 карточек
+750 карточек
+788 карточек
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 28468.56it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 карточек
+100 карточек
+150 карточек
+200 карточек
+250 карточек
+291 карточек
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 28681.65it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{'size': 591, 'nodes': 2421, 'greedy': {'ms': 9.492958000009821, 'calls': 1.34, 'right': 0.62}, 'beam': {'ms': 53.64918750092329, 'calls': 3.76, 'right': 0.64}, 'best': {'ms': 18.17343750008149, 'calls': 2.22, 'right': 0.64}}
+{'size': 1000, 'nodes': 4634, 'greedy': {'ms': 9.460124999350228, 'calls': 1.34, 'right': 0.62}, 'beam': {'ms': 54.29716649905458, 'calls': 3.76, 'right': 0.64}, 'best': {'ms': 18.041520500446495, 'calls': 2.22, 'right': 0.64}}
+{'size': 3000, 'nodes': 14016, 'greedy': {'ms': 8.706749499651778, 'calls': 1.34, 'right': 0.62}, 'beam': {'ms': 53.75125000045955, 'calls': 3.76, 'right': 0.64}, 'best': {'ms': 17.52649999980349, 'calls': 2.22, 'right': 0.64}}
+{'size': 10000, 'nodes': 41608, 'greedy': {'ms': 9.236832999704347, 'calls': 1.34, 'right': 0.62}, 'beam': {'ms': 53.339499499998055, 'calls': 3.76, 'right': 0.64}, 'best': {'ms': 17.825791500399646, 'calls': 2.22, 'right': 0.64}}
+{'size': 19334, 'nodes': 75297, 'greedy': {'ms': 9.10210450001614, 'calls': 1.34, 'right': 0.62}, 'beam': {'ms': 52.88010399999621, 'calls': 3.76, 'right': 0.64}, 'best': {'ms': 17.562957999871287, 'calls': 2.22, 'right': 0.64}}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 6370.79it/s]
+[transformers] We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+20
+40
+60
+80
+100
+Loading weights:   0%|          | 0/149 [00:00<?, ?it/s]Loading weights: 100%|██████████| 149/149 [00:00<00:00, 11785.31it/s]
+[transformers] [1mGPT2LMHeadModel LOAD REPORT[0m from: ai-forever/rugpt3small_based_on_gpt2
+Key                                     | Status     |  | 
+----------------------------------------+------------+--+-
+transformer.h.{0...11}.attn.masked_bias | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 {'free': 0.0, 'greedy': 0.02, 'best': 0.02}
+100 {'free': 0.0, 'greedy': 0.01, 'best': 0.01}
+150 {'free': 0.0, 'greedy': 0.007, 'best': 0.007}
+200 {'free': 0.0, 'greedy': 0.01, 'best': 0.025}

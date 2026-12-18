@@ -1,0 +1,5 @@
+{
+ "first": "model/epoch3",
+ "second": "model2/epoch2",
+ "dev_loss": 0.06162578135292181
+}

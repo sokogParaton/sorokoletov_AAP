@@ -1,0 +1,37 @@
+% Листинги и вывод программы лежат в папке code, это копии файлов из ../project.
+
+\chapter{Примеры входных и~выходных данных}\label{app:examples}
+
+Пример 1 (табл.~\ref{tbl:example1}). Все поля верны, обращений к модели 16 вместо 59.
+
+Входные данные, сорт «ЛЕМОНАКС», код 7652720: Включен в Госреестр Российской Федерации в I-VII световых зонах, для выращивания в условиях светокультуры. Гибрид среднеспелый. Растение индетерминантное. Лист зеленой окраски, расположение горизонтальное. Соцветие промежуточное. Плоды округлой формы. Окраска зрелого плода желтая. Средняя масса плода - 21,4~г. Дегустационная оценка - 5 баллов. Урожайность составила 2,97~кг/м2. Рекомендован для потребления в свежем виде.
+
+\begin{table}[H]
+  \caption{Выходные данные для~примера 1}\label{tbl:example1}
+  \begin{tabular}{|L{0.19}|L{0.27}|L{0.27}|L{0.27}|}
+    \hline
+    \hd{Поле} & \hd{По реестру} & \hd{Генерация по дереву} & \hd{Обычная генерация} \\ \hline
+    Культура & Томат & Томат & Томат \\ \hline
+    Срок созревания & средний (среднеспелый) & средний (среднеспелый) & средний (среднеспелый) \\ \hline
+    Регионы & \multicolumn{3}{L{0.81}|}{I световая зона, II световая зона, III световая зона, IV световая зона, V световая зона, VI световая зона, VII световая зона} \\ \hline
+  \end{tabular}
+\end{table}
+
+Пример 2. Вывод программы \texttt{demo.py} для сорта озимой пшеницы «РАЗДОЛЬЕ» (сокращен). Видно, сколько токенов разрешило дерево на каждой развилке:
+
+\VerbatimInput[lastline=4]{code/demo.txt}
+\VerbatimInput[firstline=11, listparameters={\topsep=0pt}]{code/demo.txt}
+
+\chapter{Префиксное дерево и~алгоритмы поиска}\label{app:code}
+
+Файл \texttt{trie.py} с сокращениями (\texttt{allowed} и \texttt{step} показаны в разделе~\ref{sec:scheme}):
+
+\VerbatimInput[firstline=10, lastline=16]{code/trie.py}
+\VerbatimInput[firstline=21, lastline=30, listparameters={\topsep=0pt}]{code/trie.py}
+\VerbatimInput[firstline=49, lastline=65]{code/trie.py}
+
+Файл \texttt{search.py}, вынужденные токены и точный поиск:
+
+\VerbatimInput[firstline=10, lastline=19]{code/search.py}
+\VerbatimInput[firstline=22, lastline=24, listparameters={\topsep=0pt}]{code/search.py}
+\VerbatimInput[firstline=96, lastline=130]{code/search.py}

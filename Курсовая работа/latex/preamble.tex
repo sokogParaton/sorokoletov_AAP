@@ -1,0 +1,182 @@
+% Оформление по методичке кафедры, раздел 5, и по документу «Оформление курсовых».
+% Где они расходятся (кегль глав, подписи, нумерация), взят второй документ. Компилятор: XeLaTeX.
+
+% ---------- Страница: поля 25/10/20/20 мм ----------
+\usepackage[a4paper, left=25mm, right=10mm, top=20mm, bottom=20mm,
+            headheight=17pt, headsep=3mm, footskip=8mm]{geometry}
+
+% ---------- Язык и шрифты ----------
+\usepackage{amsmath}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+\defaultfontfeatures{Ligatures=TeX}
+% Если Times New Roman и Courier New не установлены (например, в Overleaf), берутся похожие свободные шрифты.
+\IfFontExistsTF{Times New Roman}
+  {\setmainfont{Times New Roman}}
+  {\setmainfont{FreeSerif}[Extension=.otf, BoldFont=*Bold, ItalicFont=*Italic, BoldItalicFont=*BoldItalic]}
+\IfFontExistsTF{Courier New}
+  {\setmonofont{Courier New}[Scale=0.857, Ligatures=TeXOff]
+   \newfontfamily\cyrillicfonttt{Courier New}[Scale=0.857, Ligatures=TeXOff]}
+  {\setmonofont{FreeMono}[Scale=0.857, Extension=.otf, BoldFont=*Bold, ItalicFont=*Oblique, BoldItalicFont=*BoldOblique, Ligatures=TeXOff]
+   \newfontfamily\cyrillicfonttt{FreeMono}[Scale=0.857, Extension=.otf, BoldFont=*Bold, ItalicFont=*Oblique, BoldItalicFont=*BoldOblique, Ligatures=TeXOff]}
+\setmathfont{texgyretermes-math.otf}
+% Этих знаков нет в Times New Roman и Courier New.
+\newfontfamily\symbolfont{FreeSerif}[Extension=.otf]
+\usepackage{newunicodechar}
+\newunicodechar{␣}{{\symbolfont ␣}}
+\newunicodechar{↵}{{\symbolfont ↵}}
+
+% ---------- Основной текст: 14 пт, интервал 1,5, отступ 1,25 см ----------
+\usepackage{setspace}
+\makeatletter
+\renewcommand\normalsize{%
+  \@setfontsize\normalsize{14bp}{16.1bp}%
+  % выше и ниже формулы остается пустая строка
+  \abovedisplayskip 24bp plus 3bp minus 3bp
+  \belowdisplayskip \abovedisplayskip
+  \abovedisplayshortskip \abovedisplayskip
+  \belowdisplayshortskip \belowdisplayskip}
+\makeatother
+\normalsize
+\setstretch{1.5}
+\setdisplayskipstretch{1}
+\usepackage{indentfirst}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\hyphenpenalty=500               % переносы только там, где без них строка разъезжается
+\tolerance=2000
+\XeTeXdashbreakstate=0           % «С. 153–170» не рвется после тире
+\raggedbottom
+
+% ---------- Номер страницы вверху по центру. Титул первый (без номера), содержание второе; ----------
+% ---------- листы между ними (задание, рецензия, аннотация) в нумерации не участвуют. ----------
+\usepackage{fancyhdr}
+\newif\ifshowpagenumber
+\newcommand{\pagenumbertop}{\fancyhf{}%
+  \fancyhead[C]{\ifshowpagenumber\fontsize{12bp}{14bp}\selectfont\thepage\fi}%
+  \renewcommand{\headrulewidth}{0pt}}
+\pagestyle{fancy}
+\pagenumbertop
+\fancypagestyle{plain}{\pagenumbertop}
+
+% ---------- Заголовки: 14 пт, полужирные, по центру, интервал 1,0, без переносов ----------
+% Отбивка задана пустыми строками: перед заголовком 2,5 интервала, после него 3, между главой и подразделом 2.
+% Одинарная строка 14 пт равна 16,1bp.
+\usepackage{titlesec}
+\newcommand{\headingfont}{\bfseries\fontsize{14bp}{16.1bp}\selectfont\setstretch{1}%
+  \centering\hyphenpenalty=10000\exhyphenpenalty=10000}
+\titleformat{\chapter}{\headingfont}{Глава~\thechapter.}{0.35em}{}
+\titleformat{\section}{\headingfont}{\thesection}{0.35em}{}
+\titlespacing*{\chapter}{0pt}{-12bp}{32.2bp}
+\titlespacing*{name=\chapter,numberless}{0pt}{-12bp}{48.3bp}
+\titlespacing*{\section}{0pt}{40.25bp}{48.3bp}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+% Введение, заключение и другие части без номера, которые попадают в содержание
+\newcommand{\unchapter}[1]{\chapter*{#1}\phantomsection\addcontentsline{toc}{chapter}{#1}}
+
+% ---------- Содержание ----------
+\usepackage{titletoc}
+\contentsmargin{1cm}
+\newcommand{\tocdots}{\titlerule*[0.35em]{.}\contentspage}
+\newcommand{\tocchapter}{Глава~}   % в приложениях здесь стоит слово «Приложение»
+\titlecontents{chapter}[0pt]{}{\tocchapter\thecontentslabel.\ }{}{\tocdots}
+\titlecontents{section}[0.75cm]{}{\thecontentslabel\ }{}{\tocdots}
+\newcommand{\appendixtoc}{\renewcommand{\tocchapter}{Приложение~}}
+
+% ---------- Рисунки и таблицы: сквозная нумерация ----------
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{array}
+\usepackage{float}                % [H]: рисунок стоит там, где вставлен, и раздел им не заканчивается
+\usepackage{caption}
+\DeclareCaptionLabelSeparator{endash}{ – }
+% Подписи полужирные, по центру; у рисунка интервал 1,0, у таблицы 1,5
+\captionsetup{font=bf, labelsep=endash, justification=centering}
+\captionsetup[figure]{font+={stretch=1.0}, position=bottom, skip=6bp}
+\captionsetup[table]{font+={stretch=1.5}, position=top, skip=4bp}
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}
+\counterwithout{equation}{chapter}
+\setlength{\intextsep}{16.1bp}     % пустая строка с интервалом 1,0 до и после
+
+% Таблица: 12 пт, интервал 1,0. Столбец L{0.3} занимает 30 % ширины текста,
+% \hd{...} делает ячейку шапки (текст по центру).
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash\hspace{0pt}}m{\dimexpr #1\textwidth-2\tabcolsep-1.2\arrayrulewidth\relax}}
+\newcommand{\hd}[1]{\centering\arraybackslash\bfseries #1}
+\setlength{\tabcolsep}{1.5mm}
+\setlength{\extrarowheight}{1.5bp}   % текст не касается верхней линейки
+\AtBeginEnvironment{tabular}{\setstretch{1}\fontsize{12bp}{13.8bp}\selectfont\renewcommand{\arraystretch}{1.15}}
+
+% ---------- Формулы: расшифровка после слова «где» ----------
+\newif\iffirstwhere
+\newenvironment{where}
+  {\par\firstwheretrue
+   \def\item{\par\iffirstwhere\firstwherefalse\noindent\makebox[\parindent][l]{где}\fi\ignorespaces}}
+  {\par}
+
+% ---------- Списки ----------
+\usepackage{enumitem}
+% Номер с красной строки, текст после него с отметки 1,8 см
+\setlist{nosep, align=left, leftmargin=0pt, labelindent=\parindent, labelwidth=0.55cm, labelsep=0pt, itemindent=!, listparindent=\parindent}
+\setlist[enumerate,1]{label=\arabic*)}
+\setlist[itemize,1]{label=–}
+% Примеры текста из реестра
+\renewenvironment{quote}
+  {\list{}{\leftmargin=1.25cm\rightmargin=0pt\listparindent=0pt\itemindent=0pt\topsep=0pt\partopsep=0pt\parsep=0pt}\item\relax}
+  {\endlist}
+
+% ---------- Код: Courier New, 12 пт, интервал 1,0 ----------
+% 14bp * 0.857 (Scale моноширинного шрифта) = 12 пт
+\usepackage{fvextra}
+\usepackage{needspace}           % \Needspace держит короткий листинг на одной странице
+\fvset{fontsize=\fontsize{14bp}{13.6bp}, baselinestretch=1, breaklines=true, breakanywhere=true,
+       breaksymbolleft={}, breakindent=24bp, tabsize=4, listparameters={\topsep=8bp}}
+
+% ---------- Бланки: текст на линейке до правого поля ----------
+\usepackage[normalem]{ulem}
+% \expandafter раскрывает макрос вроде \topic: иначе ulem считает его одним словом и не переносит.
+\newcommand{\lined}[2][]{{\noindent #1\parfillskip=0pt\hyphenpenalty=10000\expandafter\linedtext\expandafter{#2}\par}}
+\newcommand{\linedtext}[1]{\uline{#1\hfill\mbox{}}}
+\newcommand{\emptylines}[1]{{\count255=#1\loop\ifnum\count255>0 \noindent\hrulefill\par\advance\count255 by -1 \repeat}}
+\newcommand{\blank}[1]{\underline{\hspace{#1}}}
+
+% ---------- Приложения: А, Б, В... без Ё, З, Й, О, Ч, Ь, Ы, Ъ ----------
+\newcommand{\appletter}[1]{\ifcase\value{#1}\or А\or Б\or В\or Г\or Д\or Е\or Ж\or И\or К\or Л\or М\or Н\or П\or Р\or С\or Т\or У\or Ф\or Х\or Ц\or Ш\or Щ\or Э\or Ю\or Я\fi}
+\renewcommand{\appendix}{%
+  \setcounter{chapter}{0}%
+  \renewcommand{\thechapter}{\appletter{chapter}}%
+  \counterwithin{figure}{chapter}\counterwithin{table}{chapter}\counterwithin{equation}{chapter}%
+  \titleformat{\chapter}[display]{\headingfont}{Приложение~\thechapter}{0pt}{}%
+  \titlespacing*{\chapter}{0pt}{-12bp}{48.3bp}%
+  \addtocontents{toc}{\protect\appendixtoc}}
+
+% ---------- Библиографический список: 1. 2. 3. ----------
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1.}
+\renewenvironment{thebibliography}[1]
+  {\unchapter{Библиографический список}%
+   \list{\@biblabel{\@arabic\c@enumiv}}{\usecounter{enumiv}\leftmargin=0pt \labelwidth=0pt \labelsep=0.5em
+     \itemindent=\dimexpr\parindent+\labelsep\relax \itemsep=0pt \parsep=0pt \topsep=0pt
+     \let\makelabel\bibmakelabel}\sloppy}
+  {\endlist}
+\newcommand{\bibmakelabel}[1]{\rlap{#1}\hspace{0.75cm}}   % двузначные номера, текст с отметки 2 см
+\makeatother
+
+% ---------- Ссылки внутри PDF, без рамок и цвета ----------
+\usepackage{xurl}
+\usepackage[hidelinks, unicode]{hyperref}
+\urlstyle{same}
+
+% ---------- Названия ----------
+\gappto\captionsrussian{%
+  \renewcommand{\contentsname}{Содержание}%
+  \renewcommand{\figurename}{Рисунок}%
+  \renewcommand{\tablename}{Таблица}}

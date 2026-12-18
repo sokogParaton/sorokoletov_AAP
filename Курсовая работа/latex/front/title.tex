@@ -1,0 +1,58 @@
+\begin{titlepage}
+\thispagestyle{empty}
+\singlespacing
+\setlength{\parindent}{0pt}
+\begin{minipage}[c]{25mm}
+  \includegraphics[width=63.6bp]{logo}
+\end{minipage}\hfill
+\begin{minipage}[c]{148mm}
+  \centering\fontsize{12bp}{13.8bp}\selectfont
+  \textbf{МИНИСТЕРСТВО СЕЛЬСКОГО ХОЗЯЙСТВА РОССИЙСКОЙ ФЕДЕРАЦИИ}\\
+  ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ\\
+  \textbf{«РОССИЙСКИЙ ГОСУДАРСТВЕННЫЙ АГРАРНЫЙ УНИВЕРСИТЕТ – МСХА имени К.А.~ТИМИРЯЗЕВА»}\\
+  \textbf{(ФГБОУ ВО РГАУ - МСХА имени К.А.~Тимирязева)}
+\end{minipage}
+
+\vspace{6bp}
+\hrule height 1bp \vspace{1.5bp}\hrule height 1bp
+
+\begin{center}
+  \vspace{4bp}
+  \institute\\[5bp]
+  \department
+
+  \vspace{22bp}
+  \MakeUppercase{\discipline}\\
+  \textbf{КУРСОВОЙ ПРОЕКТ}\\
+  на тему:\\[4bp]
+  \textbf{«\topic»}
+\end{center}
+
+\vspace{14bp}
+% Линия с расшифровкой под ней, первый аргумент печатается на линии
+\newcommand{\degreeline}[1]{\hspace*{7mm}\begin{minipage}[t]{\dimexpr\linewidth-7mm\relax}
+  \centering #1\vspace{-9bp}\\ \rule{\linewidth}{0.5pt}\\
+  \raggedleft\fontsize{12bp}{13.8bp}\selectfont ученая степень, ученое звание, ФИО\end{minipage}\par}
+\hfill\begin{minipage}[t]{86mm}
+  \raggedright
+  Выполнил\\
+  обучающийся \course~курса группы \group\\
+  \student\\[-2bp]
+  {\fontsize{11bp}{12bp}\selectfont ФИО}\\[6bp]
+  Допущен к защите\\[8bp]
+  Руководитель:\par
+  \degreeline{\supervisor}
+  \vspace{8bp}
+  Члены комиссии:\par
+  \degreeline{\strut}
+  \vspace{4bp}
+  \degreeline{\strut}
+  \vspace{4bp}
+  \degreeline{\strut}
+  \vspace{8bp}
+  \raggedleft Оценка \blank{52mm}\par
+\end{minipage}
+
+\vfill
+\begin{center}\textbf{Москва, \workyear}\end{center}
+\end{titlepage}

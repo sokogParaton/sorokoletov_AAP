@@ -1,0 +1,67 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  73%|███████▎  | 108/148 [00:00<00:00, 1015.37it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 629.42it/s] 
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 {'free': 0.82, 'greedy': 0.82, 'best': 0.88}
+100 {'free': 0.77, 'greedy': 0.77, 'best': 0.8}
+150 {'free': 0.767, 'greedy': 0.767, 'best': 0.787}
+200 {'free': 0.745, 'greedy': 0.745, 'best': 0.765}
+219 {'free': 0.753, 'greedy': 0.753, 'best': 0.772}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 15793.33it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 карточек
+100 карточек
+150 карточек
+200 карточек
+250 карточек
+300 карточек
+350 карточек
+400 карточек
+450 карточек
+500 карточек
+550 карточек
+600 карточек
+650 карточек
+700 карточек
+742 карточек
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 32363.12it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+50 карточек
+100 карточек
+150 карточек
+200 карточек
+250 карточек
+300 карточек
+350 карточек
+400 карточек
+450 карточек
+500 карточек
+550 карточек
+600 карточек
+650 карточек
+700 карточек
+742 карточек
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 24745.16it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer GPT2Tokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+results/top_dev.jsonl 50
+results/top_dev.jsonl 100
+results/top_dev.jsonl 150
+results/top_dev.jsonl 200
+настроечная: 1500 символов 186 вес: верно {0: 186, 0.1: 186, 0.2: 186, 0.3: 186, 0.4: 186, 0.5: 187, 0.6: 186, 0.8: 185, 1.0: 184} выбран 0.5
+results/top_second.jsonl 50
+results/top_second.jsonl 100
+results/top_second.jsonl 150
+results/top_second.jsonl 200
+results/top_second.jsonl 250
+results/top_second.jsonl 300
+results/top_second.jsonl 350
+results/top_second.jsonl 400
+results/top_second.jsonl 450
+results/top_second.jsonl 500
+results/top_second.jsonl 550
+results/top_second.jsonl 600
+results/top_second.jsonl 650
+results/top_second.jsonl 700
+вторая проверка: 742 {'cut': 594, 'full': 607, 'prior': 620}
+test 788 {'crop': 0.8756, 'crop_1500': 0.8718, 'ripeness': 0.8122, 'regions': 0.6929, 'regions_rule': 0.9619, 'card': 0.4898, 'card_rule': 0.6878}
+new_crops 291 {'crop': 0.0, 'crop_1500': 0.0, 'ripeness': 0.9759, 'regions': 0.9588, 'regions_rule': 0.9485, 'card': 0.0, 'card_rule': 0.0}
+second 742 {'crop': 0.8908, 'crop_1500': 0.8908, 'ripeness': 0.8208, 'regions': 0.6765, 'regions_rule': 0.9501, 'card': 0.4784, 'card_rule': 0.6981}
+{'C': {'crop': 0.3, 'ripeness': 3, 'regions': 3}, 'dev': {0.1: 0.8995433789954338, 0.3: 0.91324200913242, 1: 0.91324200913242, 3: 0.91324200913242}, 'rule_dev': 0.9634703196347032, 'frequent': 'Томат'}

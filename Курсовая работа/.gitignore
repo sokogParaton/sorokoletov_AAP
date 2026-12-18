@@ -1,0 +1,21 @@
+# macOS и Python
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Веса моделей: от 250 до 500 МБ, GitHub не принимает файлы больше 100 МБ.
+# Журналы обучения model/log.json и model2/log.json остаются.
+/project/model/*/
+/project/model2/*/
+/project/big/*/
+
+# Служебные файлы LaTeX
+/latex/build/
+*.synctex.gz
+
+# Прежняя версия текста: Markdown, сборка Word и ее результат
+/text/
+/Курсовая_АиП.docx
+/Курсовая_АиП.pdf
+~$*
